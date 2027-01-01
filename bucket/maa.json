@@ -1,9 +1,9 @@
 {
     "homepage": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
     "description": "Maa Assistant for Arknights, do not install unless you know what you are doing.",
-    "version": "6.23.5",
-    "hash": "2e23909b91a0aba7a1105727d06cd13cc208b0db74655a80834f0aa818df725b",
-    "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v6.23.5/MAA-v6.23.5-win-x64.zip",
+    "version": "6.24.0",
+    "hash": "d0f0c9db8b49d0114547d759b2ca345962522aa465ffa701eb5fd14e871ff7b7",
+    "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v6.24.0/MAA-v6.24.0-win-x64.zip",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v$version/MAA-v$version-win-x64.zip",
